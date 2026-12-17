@@ -2,13 +2,13 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-id="Globo.br" tvg-name="GLOBO" group-title="Canais Abertos",GLOBO
-# http://95.211.149.215:8081/look/sptv/playlist.m3u8
+http://95.211.149.215:8081/look/sptv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SBT.br" tvg-name="SBT" group-title="Canais Abertos",SBT
-# http://srv6.zoeweb.tv:1935/z343-live/stream/playlist.m3u8
+http://srv6.zoeweb.tv:1935/z343-live/stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD" group-title="Canais Abertos",RECORD
-# http://wz3.dnip.com.br/tvgazetamt/tvgazetamt.sdp/tv.m3u8
+http://wz3.dnip.com.br/tvgazetamt/tvgazetamt.sdp/tv.m3u8
 
 #EXTINF:-1 tvg-id="Band.br" tvg-name="BAND" group-title="Canais Abertos",BAND
-# http://video01.kshost.com.br/rba24509/rba24509/playlist.m3u8
+http://video01.kshost.com.br/rba24509/rba24509/playlist.m3u8
